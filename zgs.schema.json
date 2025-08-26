@@ -1,0 +1,43 @@
+{
+  "$id": "https://zoran-asim.org/zgs/schema/0.1",
+  "title": "ZGS Block (lite) 0.1",
+  "type": "object",
+  "properties": {
+    "@context": {
+      "type": "string"
+    },
+    "type": {
+      "const": "ZGSBlock"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "rare": {
+      "type": "string"
+    },
+    "mem": {
+      "type": "string"
+    },
+    "guard": {
+      "type": "string"
+    },
+    "signals": {
+      "type": "object"
+    },
+    "ethic": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "interop": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "type",
+    "domain",
+    "mem",
+    "guard"
+  ]
+}

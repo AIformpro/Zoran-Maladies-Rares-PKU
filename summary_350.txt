@@ -1,0 +1,1 @@
+Prototype public autour de la phénylcétonurie (PKU) : RAG minimal + mémoire fractale (ZDM), détection par absence active, rollback ΔM11.3, suivi diététique simulé (stdlib). Inclut README, code, métriques JSON et bloc glyphique .zgs IA↔IA. Objectif : démontrer un impact rapide, éthique et reproductible.

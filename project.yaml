@@ -1,0 +1,8 @@
+name: Zoran-Maladies-Rares-PKU
+version: "0.1.0"
+license: MIT
+contact: tabary01@gmail.com
+created: 2025-08-26
+tags: [Zoran, aSiM, PKU, maladies_rares, ΔM11.3, ZGS, RGPD, AI_Act, demo]
+description_150: "PKU rare : démo Zoran aSiM — dépistage bayésien, mémoire fractale, rollback ΔM11.3, suivi diète simulé, bloc ZGS IA↔IA. Non‑médical."
+description_350: "Prototype public autour de la phénylcétonurie (PKU) : RAG minimal + mémoire fractale (ZDM), détection par absence active, rollback ΔM11.3, suivi diététique simulé (stdlib). Inclut README, code, métriques JSON et bloc glyphique .zgs IA↔IA. Objectif : démontrer un impact rapide, éthique et reproductible."
